@@ -1,0 +1,244 @@
+body {
+    background-image: url(background-image.jpg);
+    background-color: black ,white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(rgba(0,0,0,1),rgba(0,0,0,0.3)),
+    url(background-image.jpg);
+    mask-repeat: no-repeat;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+    
+    color:white;
+    padding: 30px;
+    margin: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.btn {
+    color:red;
+    background-color: white;
+    padding: .5rem 2rem;
+    border-radius: 50px;
+    border-top: 2px;
+    
+}
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1{
+    color:black;
+    background-color: white;
+    padding: 1rem;
+    border-radius: 20px;
+    
+}
+h3 {
+    color:#ffffff;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+
+ul li {
+    list-style: none;
+    transition-duration: 0.3s;
+}
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    top: 0px;
+    
+    position: fixed;
+    width: 100%;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+}
+#back to top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: white;
+    color: red;
+    padding: 10px 15px;
+    border-radius: 15px;
+    font-size: 14px;
+    transition-duration: 2s;
+    position: fixed;
+}
+.btn:hover {
+    color: #fff;
+    background-color: red;
+}
+ul {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+    background-color: black;
+     width:70rem ;
+    height:55rem;
+   
+}
+
+a {
+    text-decoration: none;
+}
+a:hover {
+    color: #fff;
+    background-color: red;
+}
+main {
+    min-height: 100vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(0,0,0,1),rgba(0,0,0,0.3)),
+    url(background-image.jpg);
+    mask-repeat: no-repeat;
+}
+
+main h1 {
+    margin: 0%;
+    font-size: 4rem;
+    flex-direction: column;
+}
+main p {
+    width: 50%;
+    font-size: 1.4rem;
+}
+#movie_showroom{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 3rem;
+    margin-top: 2rem;
+    background-color: black;
+    width:80rem ;
+    height:65rem;
+
+}
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    background-color: white;
+    border: 1px solid black;
+    padding: 1rem;
+    min-width: 300px;
+    min-height: 250px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+.card h2,
+.card p {
+    color: black;
+}
+.card_details h2 {
+    color: black;
+    text-align: center;
+    font-size: 1.5rem;
+}
+.card_image {
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.card_details p {
+    color: black;
+     text-align: center;
+    margin-top: -10px; 
+}
+.card_actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex-direction: column;
+}
+
+.card_watchlist {
+    background: red;
+    color: white;
+
+    padding: 1rem 2rem;
+    border-radius: 30px;
+}
+
+.card_watchlist:hover {
+    color: red;
+    background: black;
+}
+.card_favourite {
+    background: black;
+    width: 50px;
+    height: 50px; 
+
+    border-radius: 50%;
+    
+    display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+image {
+    align-items: center;
+    justify-content: center;
+}
+.heart {
+    text-align: center;
+    justify-content: center;
+}
+.classwork_card {
+    width: 30rem;
+    height:15rem;
+    background-color: white;
+    color: black;
+}
+
+.card_favourite:hover {
+    background: red;
+    border: none;
+}
+#cinema { 
+    /* center a div */
+    background-color: red;
+    margin: 0 auto;
+    width: 100%;
+}
+video{
+    display: block;
+    margin: 0 auto;
+    background-color: black;
+    top: 20px;
+}
+@media screen and (max-width:600px) {
+    #movie_showroom {
+        background: red;
+    }
+}
+nav>ul {
+    display: none;
+}
+footer{
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    border-top: 1px solid white;
+}
